@@ -1,0 +1,12 @@
+# Local copyrighted reference books (never commit)
+/深入理解Linux内核-分章/
+/深入Linux内核架构-分章/
+
+# Compiled binaries and build artifacts
+examples/bin/
+*.o
+*.out
+*.ko
+*.img
+*~
+.DS_Store
